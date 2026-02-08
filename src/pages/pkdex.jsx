@@ -121,7 +121,7 @@ export default function Pkdex() {
       <section classname="sectionpk" id="contact">
         <h2>PK-DEX Contact Number, Email, and Official Website</h2>
         <p>
-          Official Website: <a href="https://www.dex.com.pk/" target="_blank">https://www.dex.com.pk/</a>
+          Official Website: <a href="https://www.dex.com.pk/" target="_blank" rel="noopener noreferrer">https://www.dex.com.pk/</a>
         </p>
         <table border="1">
           <tbody>
@@ -222,12 +222,12 @@ export default function Pkdex() {
         <article>
           <h3>PK-DEX Expands Services to New Countries</h3>
           <p>We are excited to announce the expansion of our services to new countries, including Australia and Canada. Stay tuned for more updates!</p>
-          <a href="https://www.dex.com.pk/news" target="_blank">Read more</a>
+          <a href="https://www.dex.com.pk/news" target="_blank" rel="noopener noreferrer">Read more</a>
         </article>
         <article>
           <h3>How to Ensure Your Package is Delivered on Time</h3>
           <p>Learn some tips and tricks to make sure your package is delivered on time without any issues.</p>
-          <a href="https://www.dex.com.pk/blog" target="_blank">Read more</a>
+          <a href="https://www.dex.com.pk/blog" target="_blank" rel="noopener noreferrer">Read more</a>
         </article>
       </section>
 
@@ -235,7 +235,7 @@ export default function Pkdex() {
         <h2>Connect with Us</h2>
         <p>Follow us on social media to stay updated with the latest news and offers.</p>
         <ul>
-          <li><a style={{color:"blue"}} href="https://facebook.com/p/DEX-Courier-100064159351772/?_rdc=1&_rdr" target="_blank">Facebook</a></li>
+          <li><a style={{color:"blue"}} href="https://facebook.com/p/DEX-Courier-100064159351772/?_rdc=1&_rdr" target="_blank" rel="noopener noreferrer">Facebook</a></li>
           <li><a style={{color:"blue"}} href="https://www.instagram.com/dex.pk/" target="_blank">Instagram</a></li>
         </ul>
       </section>

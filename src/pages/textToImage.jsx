@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import Helmet from 'react-helmet'
 import Header from '../components/header';
 import Footer from '../components/footer';
@@ -8,17 +8,6 @@ export default function TextImage(props) {
     const [token, setToken] = useState(localStorage.getItem('token') || "");
     let [user, setUser] = useState(null);
     
-    let handlePurchased = async() => {
-        let response = fetch('http://localhost:4000/getSingleUser', {
-            method: "POST",
-            headers: {
-                "Content-Type": "application/json",
-            },
-            body: JSON.stringify({id: user.id})
-        })
-        let data = (await response).json();
-        console.log(data);
-    }
 
     useEffect(() => {
         const storedToken = localStorage.getItem('token');

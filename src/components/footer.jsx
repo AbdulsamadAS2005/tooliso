@@ -19,13 +19,13 @@ export default function Footer() {
                     <h3>tooliso</h3>
                     <i>Your one-stop solution for free online utility tools. Simple, fast, and reliable.</i>
                     <div className="footertag">
-                        <a target="_blank" href="https://www.pinterest.com/tooliso/"><FontAwesomeIcon icon={faPinterest} /></a>
-                        <a target="_blank" href="https://www.facebook.com/profile.php?id=61575015327469"><FontAwesomeIcon icon={faFacebookF} /></a>
-                        <a target="_blank" href="https://www.instagram.com/tooliso.com_?igsh=eWRudHhqMGo0dXF6"><FontAwesomeIcon icon={faInstagram} /></a>
-                        <a target="_blank" href="https://www.linkedin.com/company/tooliso/?viewAsMember=true"><FontAwesomeIcon icon={faLinkedinIn} /></a>
-                        <a target="_blank" href="https://www.quora.com/profile/Tooliso"><FontAwesomeIcon icon={faQuora} /></a>
-                        <a target="_blank" href="https://www.reddit.com/user/Toolisopro/"><FontAwesomeIcon icon={faReddit} /></a>
-                        <a target="_blank" href="https://www.youtube.com/@Tooliso100"><FontAwesomeIcon icon={faYoutube} /></a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://www.pinterest.com/tooliso/"><FontAwesomeIcon icon={faPinterest} /></a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/profile.php?id=61575015327469"><FontAwesomeIcon icon={faFacebookF} /></a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/tooliso.com_?igsh=eWRudHhqMGo0dXF6"><FontAwesomeIcon icon={faInstagram} /></a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/company/tooliso/?viewAsMember=true"><FontAwesomeIcon icon={faLinkedinIn} /></a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://www.quora.com/profile/Tooliso"><FontAwesomeIcon icon={faQuora} /></a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://www.reddit.com/user/Toolisopro/"><FontAwesomeIcon icon={faReddit} /></a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@Tooliso100"><FontAwesomeIcon icon={faYoutube} /></a>
                     </div>
                 </div>
                 <div className="innertwo">
